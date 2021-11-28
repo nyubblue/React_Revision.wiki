@@ -11,3 +11,10 @@
 🔢 Các Reducer: 1 reducer tương đương với 1 state nhưng kèm theo các mô tả state sẽ thay đổi như thế nào khi các action khác nhau được gọi. Trong ví dụ ta có reducer là counter, nó lưu state của counter và kiểm tra action vừa được gọi là INCREMENT hay DECREMENT và trả về state mới là state+1 hay state-1 tương ứng.
 
 🔢 Các Dispatch: Khi cần dùng 1 action ở component, ta gọi action đó đơn giản bằng cách sử dụng phương thức dispatch. VD: dispatch(increment()), dispatch(decrement()).
+
+
+4. The steps for using the react
+🔢 create store for containing the data
+🔢 create reducer/slice and action: reducer will get action (type and payload)
+🔢 create Component that use store 
+🔢 use that component with <Provider store={store} >...my components </Provider>
